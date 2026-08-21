@@ -65,8 +65,8 @@ I'm much more interested in going deeper into these technologies than collecting
 
 **M.Sc. in Artificial Intelligence — University of Tehran**
 
-**Researching:** Quantum Machine Learning
-**Learning:** Quantum Computing · Machine Learning · Software Programming
+**Researching:** Quantum Machine Learning.  
+**Learning:** Quantum Computing · Machine Learning · Software Programming.  
 **Building:** Experiments, research projects, and things that make me understand computers a little better.
 
 ---
