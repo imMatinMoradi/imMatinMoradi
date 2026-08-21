@@ -46,15 +46,11 @@ My main programming languages are:
 
 | Technology    | Main Areas                                             |
 | ------------- | ------------------------------------------------------ |
-| 🦀 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white)
-   | Systems & low-level programming                        |
-| ⚙️ ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-    | Systems, algorithms & performance-oriented programming |
-| 🐍 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) | AI, QML, computation & visualization                   |
-| 🌐 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-   | Web                                                    |
-| 🎨 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
-    | Web & UI                                               |
+| 🦀 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white) | Systems & low-level programming|
+| ⚙️ ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) | Systems, algorithms & performance-oriented programming |
+| 🐍 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) | AI, QML, computation & visualization|
+| 🌐 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) | Web|
+| 🎨 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) | Web & UI|
 
 I'm much more interested in going deeper into these technologies than collecting a long list of languages.
 
